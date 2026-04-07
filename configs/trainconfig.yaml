@@ -1,0 +1,11 @@
+datapath: data #relative to src/
+trainsplit: train
+valsplit: val
+epochs: 10
+batchsize: 32
+learningrate: 0.001
+modeloutputpath: models/braintumourmodel.pth
+numclasses: 4
+inputsize: 224
+classnames: ['glioma', 'meningioma', 'notumor', 'pituitary']
+

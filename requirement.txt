@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+torch
+torchvision
+numpy
+pydantic
+mlflow
+pytest
+pyyaml
+pillow
